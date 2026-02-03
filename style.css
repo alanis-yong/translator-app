@@ -72,6 +72,10 @@ textarea {
   padding: 16px;
 }
 
+textarea, select {
+  color: black;
+}
+
 #cover {
   display: none;
   flex: 1;
